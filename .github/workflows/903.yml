@@ -642,6 +642,9 @@ jobs:
           body = render_body(gh_body, assets, gl_urls)
           # 无同版本 Release 则创建；已有则覆盖标题、说明，不删除整个 Release。
           payload = {"name": name, "description": body}
+          released_at = release.get("published_at")
+          if released_at:
+              payload["released_at"] = released_at
           if existing is None:
               payload["tag_name"] = tag
               api("POST", f"{base}/releases", token, payload)
