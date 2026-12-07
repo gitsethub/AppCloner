@@ -5,5 +5,5 @@
   
   "minRequiredVersion": "2.0.2",
   "minDownloadUrl": "https://github.com/gitsethub/AppCloner/releases",
-  "minUpdateMessage": "您的版本过低（低于 2.0.2），必须更新才能继续使用。"
+  "minUpdateMessage": "您的版本过低，必须更新后才能使用。"
 }
