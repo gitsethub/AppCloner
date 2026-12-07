@@ -646,7 +646,7 @@ jobs:
           # 无同版本 Release 则创建；已有则覆盖标题、说明，不删除整个 Release。
           payload = {"name": name, "description": body}
           # 显式传递当前 UTC 时间：既能规避 GitLab 自动生成凭证集，又不显示“历史发布”。
-          payload["released_at"] = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(time.time() - 5))
+          payload["released_at"] = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(time.time() - 0))
           if existing is None:
               payload["tag_name"] = tag
               api("POST", f"{base}/releases", token, payload)
