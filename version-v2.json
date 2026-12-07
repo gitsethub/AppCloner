@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "latestVersion": "3.2.2",
-  "latestUpdateMessage": "v3.2.2版本 应用更名为「应用克隆器」，克隆B方案优化，失败弹窗文案加 emoji表情以增加辨识度。",
-  "minRequiredVersion": "2.0.1",
+  "latestVersion": "3.2.3",
+  "latestUpdateMessage": "v3.2.3版本 修复一些mac0S11兼容性问题。",
+  "minRequiredVersion": "2.0.2",
   "minUpdateMessage": "您的版本过低，必须更新后才能使用。",
   "downloadURLs": {
     "entry1": "https://github.com/gitsethub/AppCloner/releases",
