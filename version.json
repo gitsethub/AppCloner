@@ -1,9 +1,9 @@
 {
-  "latestVersion": "3.2.3",
+  "latestVersion": "3.2.4",
   "latestDownloadUrl": "https://github.com/gitsethub/AppCloner/releases",
-  "latestUpdateMessage": "v3.2.3版本 修复一些mac0S11兼容性问题。",
+  "latestUpdateMessage": "v3.2.4版本 修复B方案的Unix 域套接字（Socket）的路径长度限制问题，自动生成新数据空间id去除AppCloner-。",
   
-  "minRequiredVersion": "2.0.2",
+  "minRequiredVersion": "2.0.3",
   "minDownloadUrl": "https://github.com/gitsethub/AppCloner/releases",
   "minUpdateMessage": "您的版本过低，必须更新后才能使用。"
 }
