@@ -1,9 +1,12 @@
 {
   "schemaVersion": 2,
+  
   "latestVersion": "3.2.4",
   "latestUpdateMessage": "v3.2.4版本 修复B方案的Unix 域套接字（Socket）的路径长度限制问题，自动生成新数据空间id去除AppCloner-。",
+  
   "minRequiredVersion": "2.0.3",
   "minUpdateMessage": "您的版本过低，必须更新后才能使用。",
+  
   "downloadURLs": {
     "entry1": "https://github.com/gitsethub/AppCloner/releases",
     "entry2": "https://gitlab.com/gitsethub/AppCloner/-/releases",
