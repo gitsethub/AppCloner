@@ -1,7 +1,7 @@
 {
   "latestVersion": "3.2.4",
   "latestDownloadUrl": "https://github.com/gitsethub/AppCloner/releases",
-  "latestUpdateMessage": "v3.2.4版本 修复B方案的Unix 域套接字（Socket）的路径长度限制问题，自动生成新数据空间id去除 AppCloner- 。",
+  "latestUpdateMessage": "v3.2.4版本 修复B方案的Unix 域套接字（Socket）的路径长度限制问题，自动生成新数据空间id去除AppCloner-。",
   
   "minRequiredVersion": "2.0.3",
   "minDownloadUrl": "https://github.com/gitsethub/AppCloner/releases",
