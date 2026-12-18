@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   
-  "latestVersion": "3.2.4",
-  "latestUpdateMessage": "v3.2.4版本 修复B方案的Unix 域套接字（Socket）的路径长度限制问题，自动生成新数据空间id去除AppCloner-。",
+  "latestVersion": "3.2.5",
+  "latestUpdateMessage": "v3.2.5版本 进一步优化B方案的Unix 域套接字（Socket）的路径长度限制问题，增强推荐方案的分析算法，已有数据空间扫描更全面。",
   
-  "minRequiredVersion": "2.0.3",
+  "minRequiredVersion": "2.0.4",
   "minUpdateMessage": "您的版本过低，必须更新后才能使用。",
   
   "downloadURLs": {
